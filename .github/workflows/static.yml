@@ -32,6 +32,8 @@ jobs:
         run: npm ci
       - name: Style
         run: npm run style
+      - name: JSON
+        run: npm run json
       - name: Build
         run: npm run build
       - name: Setup Pages

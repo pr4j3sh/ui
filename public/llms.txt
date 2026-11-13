@@ -1,0 +1,27 @@
+# ui — Frames UI
+
+CSS styles for default html tags. Usable by linking the stylesheet in any HTML page.
+
+## Usage
+
+```html
+<link rel="stylesheet" type="text/css" href="https://pr4j3sh.github.io/ui/style.css" />
+```
+
+Or import it in a CSS file:
+
+```css
+@import url("https://pr4j3sh.github.io/ui/style.css");
+```
+
+## Machine-readable endpoints
+
+- https://pr4j3sh.github.io/ui/style.css — the full stylesheet (light + dark themes via the `.dark` class on `<html>`)
+- https://pr4j3sh.github.io/ui/components.json — every documented component: section, name, description, raw HTML usage example
+- https://pr4j3sh.github.io/ui/tokens.json — design tokens (colors for light and dark themes, radii, fonts)
+- https://pr4j3sh.github.io/ui/components/ — human-readable component docs
+
+## Notes
+
+- Dark mode is class-based: add `.dark` to the `<html>` element.
+- Components are plain HTML + CSS classes (e.g. `.card`, `.tag`, `.alert`, `.btns`); no JavaScript required.

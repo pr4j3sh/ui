@@ -1,0 +1,325 @@
+{
+  "name": "frames-ui",
+  "version": "0.0.0",
+  "description": "CSS styles for default html tags.",
+  "stylesheet": "https://pr4j3sh.github.io/ui/style.css",
+  "tokens": "https://pr4j3sh.github.io/ui/tokens.json",
+  "llms": "https://pr4j3sh.github.io/ui/llms.txt",
+  "sections": [
+    {
+      "section": "Typography",
+      "components": [
+        {
+          "name": "h1",
+          "description": "Defines the largest and most important heading.",
+          "usage": "<h1>h1</h1>"
+        },
+        {
+          "name": "h2",
+          "description": "Defines the second-largest heading.",
+          "usage": "<h2>h2</h2>"
+        },
+        {
+          "name": "h3",
+          "description": "Defines the third-largest heading.",
+          "usage": "<h3>h3</h3>"
+        },
+        {
+          "name": "h4",
+          "description": "Defines the fourth-largest heading.",
+          "usage": "<h4>h4</h4>"
+        },
+        {
+          "name": "h5",
+          "description": "Defines the fifth-largest heading.",
+          "usage": "<h5>h5</h5>"
+        },
+        {
+          "name": "h6",
+          "description": "Defines the smallest and least important heading.",
+          "usage": "<h6>h6</h6>"
+        },
+        {
+          "name": "b",
+          "description": "Makes text bold for emphasis without implying importance.",
+          "usage": "<b>Bold text</b>"
+        },
+        {
+          "name": "strong",
+          "description": "Makes text bold for emphasis, implying importance.",
+          "usage": "<strong>Strong text</strong>"
+        },
+        {
+          "name": "em",
+          "description": "Used to emphasize text, typically rendered in italics.",
+          "usage": "<em>Emphasized text</em>"
+        },
+        {
+          "name": "i",
+          "description": "Used to render text in italics.",
+          "usage": "<i>Italics text</i>"
+        },
+        {
+          "name": "small",
+          "description": "Used to render small text.",
+          "usage": "<small>small text</small>"
+        },
+        {
+          "name": "code",
+          "description": "Used to render inline code.",
+          "usage": "<code>let a = 'a';</code>"
+        },
+        {
+          "name": "a",
+          "description": "Used to create hyperlinks to navigate to other pages or resources.",
+          "usage": "<a class=\"link\" href=\"/ui/components/\">Link</a>"
+        },
+        {
+          "name": "blockquote",
+          "description": "Used to define a section of content that is quoted from another source.",
+          "usage": "<blockquote>This is a quote.</blockquote>"
+        },
+        {
+          "name": "tag",
+          "description": "Used to represent a tag",
+          "usage": "<span class=\"tag\">Tag</span> <span class=\"tag success\">Success</span> <span class=\"tag error\">Error</span> <span class=\"tag warning\">Warning</span>"
+        }
+      ]
+    },
+    {
+      "section": "Layouts",
+      "components": [
+        {
+          "name": "section",
+          "description": "Defines a section of content, typically with a heading, within a document.",
+          "usage": "<section><p>Paragraph one</p><p>Paragraph two</p><p>Paragraph three</p></section>"
+        },
+        {
+          "name": "article",
+          "description": "Represents a self-contained piece of content, such as a blog post or news article.",
+          "usage": "<article><b>Title</b><p>This is a sample paragraph.</p></article>"
+        },
+        {
+          "name": "form",
+          "description": "Used to create an interactive form for collecting user input.",
+          "usage": "<form><input type=\"email\" placeholder=\"email@example.com\" /><button type=\"submit\">Submit</button></form>"
+        },
+        {
+          "name": "input",
+          "description": "Used to create an interactive input for form.",
+          "usage": "<input type=\"email\" placeholder=\"email@example.com\" />"
+        },
+        {
+          "name": "textarea",
+          "description": "Used to create an interactive textarea for form.",
+          "usage": "<textarea type=\"text\" placeholder=\"Write something...\" rows=\"5\"></textarea>"
+        },
+        {
+          "name": "hr",
+          "description": "Creates a horizontal rule or line, often used to separate content sections.",
+          "usage": "<hr />"
+        },
+        {
+          "name": "pre",
+          "description": "Represents a self-contained piece of code.",
+          "usage": "<pre><code>let a = 'a';</code>\n<code>a = 'b';</code></pre>"
+        },
+        {
+          "name": "li",
+          "description": "Creates a list.",
+          "usage": "<ul>\n  <li>One</li>\n  <li>Two</li>\n  <li>Three</li>\n</ul>"
+        },
+        {
+          "name": "nav",
+          "description": "Defines the navbar section of a document or section, typically containing navigation menu.",
+          "usage": "<nav><p>pr4j3sh</p><ul class=\"btns\"><p>github</p><p>twitter</p></ul></nav>"
+        },
+        {
+          "name": "footer",
+          "description": "Defines the footer section of a document or section, typically containing copyright or contact information.",
+          "usage": "<footer><p>&copy; pr4j3sh</p><p>twitter/github</p></footer>"
+        },
+        {
+          "name": "card",
+          "description": "Defines a card.",
+          "usage": "<article class=\"card\"><img class=\"card-img\" src=\"/ui/banner.png\" /><article class=\"card-body\"><h6>Card Title</h6><p>This is a simple description.</p></article></article>"
+        },
+        {
+          "name": "avatar",
+          "description": "Displays an user avatar image.",
+          "usage": "<img src=\"/ui/favicon.png\" class=\"avatar\" />"
+        },
+        {
+          "name": "table",
+          "description": "Displays tabular data in rows and columns.",
+          "usage": "<table>\n  <thead>\n    <tr>\n      <th>Name</th>\n      <th>Age</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Alice</td>\n      <td>25</td>\n    </tr>\n    <tr>\n      <td>Bob</td>\n      <td>30</td>\n    </tr>\n  </tbody>\n</table>"
+        }
+      ]
+    },
+    {
+      "section": "Forms",
+      "components": [
+        {
+          "name": "label + input",
+          "description": "Text inputs with an associated label.",
+          "usage": "<label for=\"name\">Name</label><input type=\"text\" id=\"name\" placeholder=\"John Doe\" />"
+        },
+        {
+          "name": "select",
+          "description": "A dropdown menu for choosing from options.",
+          "usage": "<select><option>Option 1</option><option>Option 2</option><option>Option 3</option></select>"
+        },
+        {
+          "name": "checkbox",
+          "description": "Lets the user select one or more options.",
+          "usage": "<input type=\"checkbox\" />"
+        },
+        {
+          "name": "radio",
+          "description": "Lets the user select a single option from a group.",
+          "usage": "<input type=\"radio\" name=\"group\" />"
+        },
+        {
+          "name": "switch",
+          "description": "A toggle switch for on/off states.",
+          "usage": "<input type=\"checkbox\" class=\"switch\" />"
+        },
+        {
+          "name": "fieldset",
+          "description": "Groups related form controls with a legend.",
+          "usage": "<fieldset><legend>Contact</legend><label for=\"email\">Email</label><input type=\"email\" id=\"email\" placeholder=\"email@example.com\" /></fieldset>"
+        },
+        {
+          "name": "validation",
+          "description": "Error, success and warning states indicated by helper text below the field.",
+          "usage": "<section><input type=\"email\" aria-invalid=\"true\" placeholder=\"Email\" /><p class=\"error-text\">Enter a valid email</p><input type=\"text\" placeholder=\"Username\" /><p class=\"success-text\">Username is available</p><input type=\"text\" placeholder=\"Password\" /><p class=\"warning-text\">Password must be 8+ characters</p></section>"
+        },
+        {
+          "name": "disabled",
+          "description": "Disables a control so it cannot be interacted with.",
+          "usage": "<input type=\"text\" placeholder=\"Disabled\" disabled />"
+        },
+        {
+          "name": "sizes",
+          "description": "Inputs and textareas come in small and large sizes.",
+          "usage": "<section><input type=\"text\" class=\"input-sm\" placeholder=\"Small\" /><input type=\"text\" placeholder=\"Medium\" /><input type=\"text\" class=\"input-lg\" placeholder=\"Large\" /></section>"
+        }
+      ]
+    },
+    {
+      "section": "Buttons",
+      "components": [
+        {
+          "name": "button",
+          "description": "Creates a clickable button for user interaction.",
+          "usage": "<button>Click</button>"
+        },
+        {
+          "name": "secondary",
+          "description": "Creates a clickable button of type secondary for user interaction.",
+          "usage": "<button class=\"secondary\">Click</button>"
+        },
+        {
+          "name": "small",
+          "description": "Creates a small clickable button for user interaction.",
+          "usage": "<button class=\"small\">Click</button>"
+        },
+        {
+          "name": "large",
+          "description": "Creates a large clickable button for user interaction.",
+          "usage": "<button class=\"large\">Click</button>"
+        },
+        {
+          "name": "disabled",
+          "description": "Disables a button so it cannot be interacted with.",
+          "usage": "<button disabled>Click</button>"
+        },
+        {
+          "name": "primary",
+          "description": "Applies the primary button style to any element.",
+          "usage": "<a class=\"primary\" href=\"#\">Click</a>"
+        },
+        {
+          "name": "danger",
+          "description": "Creates a clickable button of type danger for user interaction.",
+          "usage": "<button class=\"danger\">Click</button>"
+        },
+        {
+          "name": "icon",
+          "description": "Creates a clickable button of type icon for user interaction.",
+          "usage": "<button class=\"icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" d=\"M12 21q-3.775 0-6.387-2.613T3 12q0-3.45 2.25-5.988T11 3.05q.325-.05.575.088t.4.362t.163.525t-.188.575q-.425.65-.638 1.375T11.1 7.5q0 2.25 1.575 3.825T16.5 12.9q.775 0 1.538-.225t1.362-.625q.275-.175.563-.162t.512.137q.25.125.388.375t.087.6q-.35 3.45-2.937 5.725T12 21m0-2q2.2 0 3.95-1.213t2.55-3.162q-.5.125-1 .2t-1 .075q-3.075 0-5.238-2.163T9.1 7.5q0-.5.075-1t.2-1q-1.95.8-3.163 2.55T5 12q0 2.9 2.05 4.95T12 19m-.25-6.75\"/></svg></button>"
+        },
+        {
+          "name": "btns",
+          "description": "Creates a gap between a group of buttons arranging them in a row.",
+          "usage": "<article class=\"btns\"><button>Click</button><button class=\"secondary\">Click</button></article>"
+        }
+      ]
+    },
+    {
+      "section": "Feedback",
+      "components": [
+        {
+          "name": "alert",
+          "description": "Displays a status message for the user.",
+          "usage": "<article class=\"alert info\"><b>Heads up</b><p>This is an informational alert.</p></article>"
+        },
+        {
+          "name": "alert variants",
+          "description": "Success, error and warning variants.",
+          "usage": "<section><article class=\"alert success\"><p>Operation completed successfully.</p></article><article class=\"alert error\"><p>Something went wrong.</p></article><article class=\"alert warning\"><p>Please review your settings.</p></article></section>"
+        },
+        {
+          "name": "spinner",
+          "description": "Indicates loading or processing.",
+          "usage": "<div class=\"spinner\" aria-label=\"Loading\"></div>"
+        },
+        {
+          "name": "skeleton",
+          "description": "A placeholder while content loads.",
+          "usage": "<section><div class=\"skeleton h-4 w-full\"></div><div class=\"skeleton h-4 w-2/3\"></div><div class=\"skeleton h-24 w-full\"></div></section>"
+        },
+        {
+          "name": "progress",
+          "description": "Shows the completion progress of a task.",
+          "usage": "<progress value=\"70\" max=\"100\">70%</progress>"
+        },
+        {
+          "name": "empty",
+          "description": "A placeholder for empty states.",
+          "usage": "<div class=\"empty\"><p>No results found</p></div>"
+        }
+      ]
+    },
+    {
+      "section": "Misc",
+      "components": [
+        {
+          "name": "kbd",
+          "description": "Represents keyboard input.",
+          "usage": "<kbd>Ctrl</kbd> + <kbd>K</kbd>"
+        },
+        {
+          "name": "mark",
+          "description": "Highlights a portion of text.",
+          "usage": "<p>Highlight <mark>this text</mark> now</p>"
+        },
+        {
+          "name": "details",
+          "description": "A disclosure widget that expands on demand.",
+          "usage": "<details><summary>Click to expand</summary><div><p>Hidden content goes here.</p></div></details>"
+        },
+        {
+          "name": "figure",
+          "description": "Represents media with a caption.",
+          "usage": "<figure><img src=\"/ui/favicon.png\" class=\"avatar\" /><figcaption>The Frames mascot</figcaption></figure>"
+        },
+        {
+          "name": "tooltip",
+          "description": "Shows extra information on hover or focus.",
+          "usage": "<span data-tooltip=\"Tooltip text\">Hover me</span>"
+        }
+      ]
+    }
+  ]
+}
